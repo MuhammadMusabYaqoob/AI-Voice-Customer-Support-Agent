@@ -225,41 +225,4 @@ git checkout -b feature-xyz
 git add .
 git commit -m "Added new feature"
 git push origin feature-xyz
-```
-
-
-
-
------------------------------
-
-👉 This renders very clearly and is **GitHub-native**.
-
----
-
-## 🔥 OPTION 2: RED WARNING (HTML – VERY VISIBLE)
-
-GitHub allows limited HTML. If you want **red text**, use this:
-
-```html
-<hr>
-
-<h2 style="color:red;">🚨 IMPORTANT: DO NOT PUSH TO MAIN 🚨</h2>
-
-<p><strong>All contributors must create a new branch before making changes.</strong></p>
-
-<pre>
-# 1. Create a new branch
-git checkout -b feature-xyz
-
-# 2. Make changes
-git add .
-git commit -m "Added new feature"
-
-# 3. Push branch
-git push origin feature-xyz
-</pre>
-
-<p style="color:red;"><strong>Direct pushes to main are blocked.</strong></p>
-
-<hr>
 
